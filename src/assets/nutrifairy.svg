@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" width="200" height="280">
+  <defs>
+    <!-- Wing gradients - translucent iridescent -->
+    <radialGradient id="wingL" cx="60%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffd6e7" stop-opacity="0.9"/>
+      <stop offset="40%" stop-color="#c9b8ff" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#a8edea" stop-opacity="0.3"/>
+    </radialGradient>
+    <radialGradient id="wingR" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffd6e7" stop-opacity="0.9"/>
+      <stop offset="40%" stop-color="#c9b8ff" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#a8edea" stop-opacity="0.3"/>
+    </radialGradient>
+    <!-- Glow around fairy -->
+    <radialGradient id="fairyGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe4f0" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ffe4f0" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Skin tone -->
+    <radialGradient id="skinGrad" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#fde8d8"/>
+      <stop offset="100%" stop-color="#f4c5a0"/>
+    </radialGradient>
+    <!-- Hair gradient - red/rose curly -->
+    <radialGradient id="hairGrad" cx="50%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#ff8c69"/>
+      <stop offset="50%" stop-color="#e8503a"/>
+      <stop offset="100%" stop-color="#c0392b"/>
+    </radialGradient>
+    <!-- Dress -->
+    <linearGradient id="dressGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8e8f8"/>
+      <stop offset="100%" stop-color="#c8c8e8"/>
+    </linearGradient>
+    <!-- Sparkle filter -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Ambient glow behind fairy -->
+  <ellipse cx="100" cy="150" rx="80" ry="90" fill="url(#fairyGlow)"/>
+
+  <!-- === WINGS === -->
+  <!-- Left upper wing -->
+  <path d="M100,110 C60,70 10,60 20,100 C30,130 70,125 100,120" 
+        fill="url(#wingL)" stroke="#e8c5ff" stroke-width="1" opacity="0.85"/>
+  <!-- Left lower wing -->
+  <path d="M100,120 C65,115 30,130 40,155 C50,170 80,155 100,145" 
+        fill="url(#wingL)" stroke="#e8c5ff" stroke-width="0.8" opacity="0.7"/>
+  <!-- Right upper wing -->
+  <path d="M100,110 C140,70 190,60 180,100 C170,130 130,125 100,120" 
+        fill="url(#wingR)" stroke="#e8c5ff" stroke-width="1" opacity="0.85"/>
+  <!-- Right lower wing -->
+  <path d="M100,120 C135,115 170,130 160,155 C150,170 120,155 100,145" 
+        fill="url(#wingR)" stroke="#e8c5ff" stroke-width="0.8" opacity="0.7"/>
+  <!-- Wing veins -->
+  <path d="M100,112 C80,90 45,78 30,90" stroke="#d4a0ff" stroke-width="0.6" fill="none" opacity="0.5"/>
+  <path d="M100,112 C120,90 155,78 170,90" stroke="#d4a0ff" stroke-width="0.6" fill="none" opacity="0.5"/>
+
+  <!-- === BODY / DRESS === -->
+  <!-- Skirt -->
+  <path d="M82,175 C70,195 65,220 68,240 L132,240 C135,220 130,195 118,175 Z" 
+        fill="url(#dressGrad)" stroke="#b0b0d8" stroke-width="1"/>
+  <!-- Dress bodice -->
+  <rect x="84" y="155" width="32" height="25" rx="5" fill="url(#dressGrad)" stroke="#b0b0d8" stroke-width="1"/>
+  <!-- Dress ruffle layers -->
+  <path d="M68,220 C80,215 100,218 132,220" stroke="#d8d8f0" stroke-width="2" fill="none"/>
+  <path d="M66,230 C80,225 100,228 134,230" stroke="#d8d8f0" stroke-width="2" fill="none"/>
+  <!-- Little bow at waist -->
+  <path d="M92,172 C95,168 100,170 100,170 C100,170 105,168 108,172 C105,175 100,173 100,173 C100,173 95,175 92,172Z" fill="#f0a0c0"/>
+
+  <!-- === NECK === -->
+  <rect x="95" y="145" width="10" height="14" rx="4" fill="url(#skinGrad)"/>
+
+  <!-- === HEAD === -->
+  <ellipse cx="100" cy="130" rx="26" ry="28" fill="url(#skinGrad)" filter="url(#softGlow)"/>
+
+  <!-- === HAIR - curly red === -->
+  <!-- Back hair mass -->
+  <ellipse cx="100" cy="118" rx="30" ry="22" fill="#c0392b"/>
+  <!-- Hair top volume -->
+  <ellipse cx="100" cy="108" rx="27" ry="20" fill="#e8503a"/>
+  <!-- Left curls -->
+  <circle cx="75" cy="122" r="10" fill="#e8503a"/>
+  <circle cx="70" cy="132" r="9" fill="#c0392b"/>
+  <circle cx="73" cy="142" r="8" fill="#e8503a"/>
+  <circle cx="78" cy="150" r="7" fill="#d44030"/>
+  <!-- Right curls -->
+  <circle cx="125" cy="122" r="10" fill="#e8503a"/>
+  <circle cx="130" cy="132" r="9" fill="#c0392b"/>
+  <circle cx="127" cy="142" r="8" fill="#e8503a"/>
+  <circle cx="122" cy="150" r="7" fill="#d44030"/>
+  <!-- Top curls -->
+  <circle cx="88" cy="108" r="9" fill="#ff8c69"/>
+  <circle cx="100" cy="104" r="10" fill="#ff8c69"/>
+  <circle cx="112" cy="108" r="9" fill="#ff8c69"/>
+  <!-- Hair highlight -->
+  <ellipse cx="95" cy="110" rx="8" ry="5" fill="#ffaa88" opacity="0.5"/>
+
+  <!-- === GREEN FLOWER in hair === -->
+  <circle cx="85" cy="110" r="5" fill="#2ecc71"/>
+  <circle cx="82" cy="107" r="3" fill="#27ae60"/>
+  <circle cx="88" cy="107" r="3" fill="#27ae60"/>
+  <circle cx="85" cy="106" r="2.5" fill="#f9e94e"/>
+
+  <!-- === FACE === -->
+  <!-- Eyes - big, kind, sparkly -->
+  <ellipse cx="90" cy="130" rx="7" ry="7.5" fill="#2c1810"/>
+  <ellipse cx="110" cy="130" rx="7" ry="7.5" fill="#2c1810"/>
+  <!-- Iris -->
+  <ellipse cx="90" cy="130" rx="5.5" ry="6" fill="#5d8a3c"/>
+  <ellipse cx="110" cy="130" rx="5.5" ry="6" fill="#5d8a3c"/>
+  <!-- Pupil -->
+  <circle cx="90" cy="130" r="3.5" fill="#1a1a1a"/>
+  <circle cx="110" cy="130" r="3.5" fill="#1a1a1a"/>
+  <!-- Eye sparkle -->
+  <circle cx="92" cy="127" r="1.8" fill="white"/>
+  <circle cx="112" cy="127" r="1.8" fill="white"/>
+  <circle cx="88" cy="132" r="0.8" fill="white" opacity="0.7"/>
+  <!-- Eyelashes (upper) -->
+  <path d="M83,124 C84,122 85,121 87,122" stroke="#2c1810" stroke-width="1.2" fill="none"/>
+  <path d="M95,123 C96,121 98,120 99,122" stroke="#2c1810" stroke-width="1.2" fill="none"/>
+  <path d="M103,123 C104,121 106,120 107,122" stroke="#2c1810" stroke-width="1.2" fill="none"/>
+  <path d="M113,124 C114,122 116,121 117,122" stroke="#2c1810" stroke-width="1.2" fill="none"/>
+
+  <!-- Nose - tiny button -->
+  <ellipse cx="100" cy="138" rx="3" ry="2" fill="#f0b090" opacity="0.6"/>
+
+  <!-- Mouth - sweet smile -->
+  <path d="M92,145 C96,150 104,150 108,145" stroke="#e06060" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="84" cy="138" rx="7" ry="5" fill="#ffb3ba" opacity="0.4"/>
+  <ellipse cx="116" cy="138" rx="7" ry="5" fill="#ffb3ba" opacity="0.4"/>
+
+  <!-- === ARMS === -->
+  <!-- Left arm -->
+  <path d="M84,162 C72,168 62,175 58,185" stroke="#f4c5a0" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- Right arm - holding wand -->
+  <path d="M116,162 C128,168 138,175 142,183" stroke="#f4c5a0" stroke-width="7" fill="none" stroke-linecap="round"/>
+
+  <!-- Left hand (resting on lap) -->
+  <ellipse cx="57" cy="187" rx="6" ry="5" fill="#fde8d8"/>
+  <!-- Right hand -->
+  <ellipse cx="143" cy="185" rx="6" ry="5" fill="#fde8d8"/>
+
+  <!-- === MAGIC WAND === -->
+  <line x1="143" y1="185" x2="158" y2="165" stroke="#c8a060" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Wand star tip -->
+  <polygon points="158,152 161,160 169,160 163,165 165,173 158,168 151,173 153,165 147,160 155,160" 
+           fill="#ffe44d" stroke="#f0b800" stroke-width="0.8" filter="url(#glow)"/>
+
+  <!-- === SPARKLES around fairy === -->
+  <!-- Sparkle 1 -->
+  <g filter="url(#glow)" opacity="0.9">
+    <line x1="45" y1="90" x2="45" y2="98" stroke="#ffe44d" stroke-width="1.5"/>
+    <line x1="41" y1="94" x2="49" y2="94" stroke="#ffe44d" stroke-width="1.5"/>
+    <line x1="42" y1="91" x2="48" y2="97" stroke="#ffe44d" stroke-width="1"/>
+    <line x1="48" y1="91" x2="42" y2="97" stroke="#ffe44d" stroke-width="1"/>
+  </g>
+  <!-- Sparkle 2 -->
+  <g filter="url(#glow)" opacity="0.8">
+    <line x1="160" y1="85" x2="160" y2="91" stroke="#ff9de2" stroke-width="1.5"/>
+    <line x1="157" y1="88" x2="163" y2="88" stroke="#ff9de2" stroke-width="1.5"/>
+  </g>
+  <!-- Sparkle 3 -->
+  <g filter="url(#glow)" opacity="0.7">
+    <line x1="35" y1="155" x2="35" y2="161" stroke="#a8edea" stroke-width="1.5"/>
+    <line x1="32" y1="158" x2="38" y2="158" stroke="#a8edea" stroke-width="1.5"/>
+    <line x1="33" y1="156" x2="37" y2="160" stroke="#a8edea" stroke-width="1"/>
+    <line x1="37" y1="156" x2="33" y2="160" stroke="#a8edea" stroke-width="1"/>
+  </g>
+  <!-- Sparkle 4 -->
+  <g filter="url(#glow)" opacity="0.9">
+    <line x1="170" y1="145" x2="170" y2="153" stroke="#c9b8ff" stroke-width="1.5"/>
+    <line x1="166" y1="149" x2="174" y2="149" stroke="#c9b8ff" stroke-width="1.5"/>
+    <line x1="167" y1="146" x2="173" y2="152" stroke="#c9b8ff" stroke-width="1"/>
+    <line x1="173" y1="146" x2="167" y2="152" stroke="#c9b8ff" stroke-width="1"/>
+  </g>
+  <!-- Tiny dot sparkles -->
+  <circle cx="55" cy="115" r="2" fill="#ffe44d" filter="url(#glow)" opacity="0.8"/>
+  <circle cx="150" cy="105" r="1.5" fill="#ff9de2" filter="url(#glow)" opacity="0.9"/>
+  <circle cx="40" cy="175" r="1.5" fill="#a8edea" filter="url(#glow)" opacity="0.7"/>
+  <circle cx="165" cy="175" r="2" fill="#c9b8ff" filter="url(#glow)" opacity="0.8"/>
+
+  <!-- Necklace -->
+  <path d="M92,155 C96,158 104,158 108,155" stroke="#c9b8ff" stroke-width="1.2" fill="none"/>
+  <circle cx="100" cy="159" r="2.5" fill="#c084fc" filter="url(#glow)"/>
+
+  <!-- === FLOATING ANIMATION hint (title) === -->
+  <title>NutriFairy - Kind, Glowing Guardian of Good Food</title>
+</svg>

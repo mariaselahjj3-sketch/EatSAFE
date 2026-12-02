@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base ──────────────────────────────────────────────────── */
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-haunted text-ghost;
+    font-family: 'Nunito', sans-serif;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(ellipse at 20% 20%, rgba(147, 51, 234, 0.08) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 80%, rgba(255, 117, 24, 0.05) 0%, transparent 60%);
+  }
+
+  h1, h2, h3 {
+    font-family: 'Creepster', cursive;
+  }
+}
+
+/* ── Utilities ─────────────────────────────────────────────── */
+@layer utilities {
+  /* Cobweb corner decorations */
+  .cobweb-tl::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 80px; height: 80px;
+    background-image:
+      linear-gradient(135deg, rgba(200,180,255,0.15) 1px, transparent 1px),
+      linear-gradient(45deg, rgba(200,180,255,0.15) 1px, transparent 1px);
+    background-size: 20px 20px;
+    clip-path: polygon(0 0, 80% 0, 0 80%);
+  }
+
+  /* Spooky text glow */
+  .text-glow-fairy {
+    text-shadow: 0 0 10px #c084fc, 0 0 25px #9333ea;
+  }
+  .text-glow-pixie {
+    text-shadow: 0 0 10px #4ade80, 0 0 25px #16a34a;
+  }
+  .text-glow-pumpkin {
+    text-shadow: 0 0 10px #ff7518, 0 0 25px #ea580c;
+  }
+}
+
+/* ── Scrollbar ─────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0d0117; }
+::-webkit-scrollbar-thumb { background: #581c87; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #7c3aed; }
+
+/* ── Selection ─────────────────────────────────────────────── */
+::selection {
+  background: rgba(192, 132, 252, 0.3);
+  color: #e8e8f0;
+}
+
+/* ── Focus rings ───────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid #c084fc;
+  outline-offset: 2px;
+  border-radius: 4px;
+}

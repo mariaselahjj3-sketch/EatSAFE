@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Type-check on TypeScript Save",
+      "trigger": "PostFileSave",
+      "description": "Runs tsc + vite build after any TypeScript file is saved to catch type errors immediately",
+      "matcher": "\\.(ts|tsx)$",
+      "action": {
+        "type": "command",
+        "command": "cmd /c \"cd /d c:\\Users\\Jincy\\OneDrive\\Desktop\\EatSAFE && npm run build 2>&1 | tail -5\""
+      }
+    }
+  ]
+}

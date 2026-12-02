@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" width="200" height="300">
+  <defs>
+    <!-- Spooky wing gradients - like ref images but eerie -->
+    <radialGradient id="pixieWingL" cx="55%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#9b59b6" stop-opacity="0.85"/>
+      <stop offset="40%" stop-color="#4ade80" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#1a0030" stop-opacity="0.3"/>
+    </radialGradient>
+    <radialGradient id="pixieWingR" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#9b59b6" stop-opacity="0.85"/>
+      <stop offset="40%" stop-color="#4ade80" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#1a0030" stop-opacity="0.3"/>
+    </radialGradient>
+    <!-- Eerie green glow -->
+    <radialGradient id="pixieGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#4ade80" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Skin - slightly greenish like ref -->
+    <radialGradient id="pixieSkin" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#c8a870"/>
+      <stop offset="100%" stop-color="#9a7840"/>
+    </radialGradient>
+    <!-- Hat - worn leather brown like ref images -->
+    <linearGradient id="hatGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5a3e28"/>
+      <stop offset="100%" stop-color="#3a2510"/>
+    </linearGradient>
+    <!-- Hat band -->
+    <linearGradient id="hatBandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b6914"/>
+      <stop offset="100%" stop-color="#c8a020"/>
+    </linearGradient>
+    <!-- Staff wood -->
+    <linearGradient id="staffGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5a3a1a"/>
+      <stop offset="100%" stop-color="#8b6030"/>
+    </linearGradient>
+    <!-- Spooky glow filter -->
+    <filter id="evilGlow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="greenGlow">
+      <feColorMatrix type="matrix" values="0 0 0 0 0.3  0 1 0 0 0.9  0 0 0 0 0.5  0 0 0 1 0"/>
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="purpleGlow">
+      <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Eerie ambient glow behind pixie -->
+  <ellipse cx="100" cy="170" rx="75" ry="85" fill="url(#pixieGlow)"/>
+
+  <!-- === WINGS (iridescent, like ref images) === -->
+  <!-- Left upper wing - large, swept back -->
+  <path d="M98,120 C75,85 20,70 28,108 C35,135 72,130 98,125"
+        fill="url(#pixieWingL)" stroke="#7c3aed" stroke-width="1.2" opacity="0.9"/>
+  <!-- Left lower wing -->
+  <path d="M98,128 C68,122 32,140 42,162 C52,178 80,162 98,150"
+        fill="url(#pixieWingL)" stroke="#7c3aed" stroke-width="0.9" opacity="0.75"/>
+  <!-- Right upper wing -->
+  <path d="M102,120 C125,85 180,70 172,108 C165,135 128,130 102,125"
+        fill="url(#pixieWingR)" stroke="#7c3aed" stroke-width="1.2" opacity="0.9"/>
+  <!-- Right lower wing -->
+  <path d="M102,128 C132,122 168,140 158,162 C148,178 120,162 102,150"
+        fill="url(#pixieWingR)" stroke="#7c3aed" stroke-width="0.9" opacity="0.75"/>
+  <!-- Wing veins (spooky) -->
+  <path d="M99,122 C82,100 55,88 38,96" stroke="#4ade80" stroke-width="0.7" fill="none" opacity="0.6"/>
+  <path d="M101,122 C118,100 145,88 162,96" stroke="#4ade80" stroke-width="0.7" fill="none" opacity="0.6"/>
+  <path d="M99,130 C80,128 55,142 50,155" stroke="#9b59b6" stroke-width="0.6" fill="none" opacity="0.5"/>
+  <path d="M101,130 C120,128 145,142 150,155" stroke="#9b59b6" stroke-width="0.6" fill="none" opacity="0.5"/>
+
+  <!-- === BODY (like ref - small, wiry, leather straps) === -->
+  <!-- Ragged trousers -->
+  <path d="M86,210 L80,270 L90,270 L100,240 L110,270 L120,270 L114,210 Z" fill="#4a3020" stroke="#3a2010" stroke-width="1"/>
+  <!-- Trouser ragged bottoms -->
+  <path d="M80,268 C82,265 84,268 86,265 C88,268 90,265 90,268" stroke="#3a2010" stroke-width="1" fill="#4a3020"/>
+  <path d="M114,268 C116,265 118,268 120,265 C122,268 124,265 124,268" stroke="#3a2010" stroke-width="1" fill="#4a3020"/>
+  <!-- Leather belt like ref -->
+  <rect x="84" y="205" width="32" height="8" rx="2" fill="#6b4820" stroke="#c8a020" stroke-width="1"/>
+  <rect x="97" y="204" width="6" height="10" rx="1" fill="#c8a020"/>
+  <!-- Torso (bare like the ref images) -->
+  <path d="M86,165 C80,175 78,195 80,210 L120,210 C122,195 120,175 114,165 Z" fill="#b8946a" stroke="#9a7840" stroke-width="1"/>
+  <!-- Leather strap across chest (like ref) -->
+  <path d="M86,172 C95,185 100,180 114,175" stroke="#6b4820" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="100" cy="180" r="4" fill="#c8a020" stroke="#8b6914" stroke-width="1"/>
+
+  <!-- === NECK === -->
+  <rect x="95" y="155" width="10" height="14" rx="4" fill="url(#pixieSkin)"/>
+
+  <!-- Ear ring like ref - hoop earring -->
+  <circle cx="122" cy="168" r="4" fill="none" stroke="#c8a020" stroke-width="1.5"/>
+
+  <!-- === HEAD === -->
+  <ellipse cx="100" cy="140" rx="25" ry="24" fill="url(#pixieSkin)"/>
+
+  <!-- POINTED EARS (key feature from ref images) -->
+  <!-- Left ear - long pointed elf ear -->
+  <path d="M76,138 C65,130 58,120 70,118 C76,120 78,130 80,138 Z" fill="#c8a870" stroke="#9a7840" stroke-width="0.8"/>
+  <path d="M76,138 C68,133 64,125 70,122" stroke="#b89060" stroke-width="0.6" fill="none"/>
+  <!-- Right ear - long pointed -->
+  <path d="M124,138 C135,130 142,120 130,118 C124,120 122,130 120,138 Z" fill="#c8a870" stroke="#9a7840" stroke-width="0.8"/>
+  <!-- Ear inner colour (reddish like ref) -->
+  <path d="M78,135 C72,128 68,122 72,120" stroke="#e08060" stroke-width="1" fill="none" opacity="0.7"/>
+  <path d="M122,135 C128,128 132,122 128,120" stroke="#e08060" stroke-width="1" fill="none" opacity="0.7"/>
+
+  <!-- === HAT (droopy tall hat with bell - KEY ref feature) === -->
+  <!-- Hat main body - tall and droopy/floppy like ref -->
+  <path d="M78,135 C80,120 82,105 88,90 C90,80 92,65 96,52 C98,46 102,46 104,52 C108,65 110,80 112,90 C118,105 120,120 122,135 Z"
+        fill="url(#hatGrad)" stroke="#2a1a08" stroke-width="1.5"/>
+  <!-- Hat droops to one side (like ref - hat top tilts left) -->
+  <path d="M96,52 C94,45 90,35 85,28 C82,22 86,16 90,20 C93,27 96,38 98,48"
+        fill="url(#hatGrad)" stroke="#2a1a08" stroke-width="1.5"/>
+  <!-- Hat tip drooping -->
+  <path d="M85,28 C80,24 75,22 74,25 C76,30 82,30 86,32"
+        fill="#4a3020" stroke="#2a1a08" stroke-width="1"/>
+  <!-- Hat band (worn leather strap like ref) -->
+  <path d="M80,133 C88,128 100,126 120,133" stroke="#6b4820" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M80,133 C88,128 100,126 120,133" stroke="#c8a020" stroke-width="1" fill="none"/>
+  <!-- Hat band buckle/decoration -->
+  <circle cx="96" cy="128" r="3" fill="#c8a020" stroke="#8b6914" stroke-width="0.8"/>
+  <!-- BELL at hat tip (key ref feature!) -->
+  <circle cx="74" cy="26" r="6" fill="#c8a020" stroke="#8b6914" stroke-width="1.2"/>
+  <path d="M71,26 C71,30 77,30 77,26" fill="#8b6914"/>
+  <circle cx="74" cy="30" r="1.5" fill="#6b4820"/>
+  <!-- Bell shine -->
+  <circle cx="72" cy="24" r="1.5" fill="#ffe090" opacity="0.7"/>
+  <!-- Hat wrinkle lines (worn, like ref) -->
+  <path d="M90,100 C92,95 94,100 93,105" stroke="#3a2510" stroke-width="0.8" fill="none" opacity="0.6"/>
+  <path d="M108,100 C106,95 104,100 105,105" stroke="#3a2510" stroke-width="0.8" fill="none" opacity="0.6"/>
+
+  <!-- === FACE === -->
+  <!-- Eyes - wide, mischievous, slightly angry like ref -->
+  <!-- Eye whites -->
+  <ellipse cx="89" cy="140" rx="8" ry="7" fill="#f0e8d0"/>
+  <ellipse cx="111" cy="140" rx="8" ry="7" fill="#f0e8d0"/>
+  <!-- Iris - yellow-green eerie colour -->
+  <ellipse cx="89" cy="140" rx="6" ry="5.5" fill="#8bc34a"/>
+  <ellipse cx="111" cy="140" rx="6" ry="5.5" fill="#8bc34a"/>
+  <!-- Pupil - vertical slit (spooky!) -->
+  <ellipse cx="89" cy="140" rx="2.5" ry="4.5" fill="#1a0030"/>
+  <ellipse cx="111" cy="140" rx="2.5" ry="4.5" fill="#1a0030"/>
+  <!-- Eye highlight -->
+  <circle cx="91" cy="137" r="1.5" fill="white"/>
+  <circle cx="113" cy="137" r="1.5" fill="white"/>
+  <!-- Mischievous eyebrows - angled inward like ref -->
+  <path d="M82,133 C85,130 90,131 93,133" stroke="#3a2510" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M107,133 C110,131 115,130 118,133" stroke="#3a2510" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Eyebrow inner angle (mean expression) -->
+  <path d="M83,134 C85,131 88,131" stroke="#3a2510" stroke-width="1.5" fill="none"/>
+  <path d="M112,131 C115,131 117,134" stroke="#3a2510" stroke-width="1.5" fill="none"/>
+
+  <!-- Nose - broad, bulbous like ref -->
+  <ellipse cx="100" cy="147" rx="5" ry="4" fill="#b89060"/>
+  <ellipse cx="97" cy="149" rx="2" ry="1.5" fill="#9a7840" opacity="0.5"/>
+  <ellipse cx="103" cy="149" rx="2" ry="1.5" fill="#9a7840" opacity="0.5"/>
+
+  <!-- WICKED GRIN (key feature - like ref's mischievous smile) -->
+  <path d="M86,156 C90,162 95,164 100,163 C105,164 110,162 114,156" 
+        stroke="#3a1a0a" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Teeth showing (wicked grin) -->
+  <path d="M90,158 L90,163 L93,163 L93,158" fill="white" stroke="#c0c0a0" stroke-width="0.5"/>
+  <path d="M93,159 L93,164 L96,164 L96,159" fill="white" stroke="#c0c0a0" stroke-width="0.5"/>
+  <path d="M96,159 L96,164 L99,164 L99,159" fill="white" stroke="#c0c0a0" stroke-width="0.5"/>
+  <path d="M101,159 L101,164 L104,164 L104,159" fill="white" stroke="#c0c0a0" stroke-width="0.5"/>
+  <path d="M104,159 L104,163 L107,163 L107,158" fill="white" stroke="#c0c0a0" stroke-width="0.5"/>
+  <!-- Slight fang on each side (spooky!) -->
+  <path d="M88,158 L87,165" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <path d="M112,158 L113,165" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <!-- Cheek texture - slightly rough like ref -->
+  <ellipse cx="82" cy="148" rx="6" ry="4" fill="#e09060" opacity="0.25"/>
+  <ellipse cx="118" cy="148" rx="6" ry="4" fill="#e09060" opacity="0.25"/>
+
+  <!-- === ARMS === -->
+  <!-- Left arm - reaching/gesturing like ref -->
+  <path d="M86,172 C74,178 60,185 50,195" stroke="#b8946a" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- Right arm - holding staff, slightly raised -->
+  <path d="M114,170 C126,165 138,158 148,152" stroke="#b8946a" stroke-width="8" fill="none" stroke-linecap="round"/>
+
+  <!-- Left hand -->
+  <ellipse cx="48" cy="197" rx="8" ry="6" fill="#c8a870"/>
+  <!-- Clawed fingers (spooky!) -->
+  <path d="M42,194 C38,190 36,186 38,184" stroke="#c8a870" stroke-width="4" stroke-linecap="round"/>
+  <path d="M44,192 C41,187 40,183 42,181" stroke="#c8a870" stroke-width="4" stroke-linecap="round"/>
+  <path d="M48,192 C46,187 46,182 48,180" stroke="#c8a870" stroke-width="4" stroke-linecap="round"/>
+  <!-- Fingernails (dark) -->
+  <path d="M37,184 C37,182 39,181 40,183" stroke="#2a1a0a" stroke-width="0.8" fill="#3a2a1a"/>
+  <path d="M41,181 C41,179 43,178 44,180" stroke="#2a1a0a" stroke-width="0.8" fill="#3a2a1a"/>
+
+  <!-- Right hand on staff -->
+  <ellipse cx="150" cy="150" rx="8" ry="6" fill="#c8a870"/>
+
+  <!-- === GNARLED STAFF (key ref feature) === -->
+  <!-- Staff body - gnarled, twisted wood like ref -->
+  <path d="M150,152 C148,165 146,185 144,205 C142,225 140,250 142,270"
+        stroke="url(#staffGrad)" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- Knot in wood -->
+  <ellipse cx="145" cy="195" rx="5" ry="4" fill="#6b4020" stroke="#4a2a10" stroke-width="0.8"/>
+  <!-- Branch stub at top -->
+  <path d="M150,155 C155,148 160,142 158,136" stroke="#5a3a1a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M150,155 C155,160 162,160 165,155" stroke="#5a3a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- SPOOKY GLOWING ORB at staff tip (added for Halloween) -->
+  <circle cx="158" cy="133" r="9" fill="#4ade80" opacity="0.3" filter="url(#evilGlow)"/>
+  <circle cx="158" cy="133" r="6" fill="#22c55e" opacity="0.6" filter="url(#evilGlow)"/>
+  <circle cx="158" cy="133" r="3.5" fill="#86efac"/>
+  <circle cx="156" cy="131" r="1.5" fill="white" opacity="0.8"/>
+
+  <!-- === SPOOKY EFFECTS around HarmPixie === -->
+  <!-- Mini skulls floating -->
+  <g opacity="0.7" filter="url(#purpleGlow)">
+    <ellipse cx="30" cy="100" rx="8" ry="7" fill="#c084fc"/>
+    <ellipse cx="30" cy="104" rx="5" ry="4" fill="#c084fc"/>
+    <circle cx="27" cy="99" r="2" fill="#0d0117"/>
+    <circle cx="33" cy="99" r="2" fill="#0d0117"/>
+    <path d="M26,104 L28,104 M30,104 L32,104 M34,104 L36,104" stroke="#0d0117" stroke-width="1"/>
+  </g>
+  <!-- Tiny bat left -->
+  <g opacity="0.8" fill="#7c3aed">
+    <path d="M22,140 C18,135 12,134 15,138 C17,141 20,140 22,142 C24,140 27,141 29,138 C32,134 26,135 22,140Z"/>
+    <ellipse cx="22" cy="141" rx="3" ry="4" fill="#6d28d9"/>
+  </g>
+  <!-- Tiny bat right -->
+  <g opacity="0.7" fill="#7c3aed">
+    <path d="M172,120 C168,115 162,114 165,118 C167,121 170,120 172,122 C174,120 177,121 179,118 C182,114 176,115 172,120Z"/>
+    <ellipse cx="172" cy="121" rx="3" ry="4" fill="#6d28d9"/>
+  </g>
+  <!-- Eerie green sparkle drips from staff -->
+  <circle cx="162" cy="145" r="2" fill="#4ade80" opacity="0.8" filter="url(#evilGlow)"/>
+  <circle cx="167" cy="155" r="1.5" fill="#4ade80" opacity="0.6" filter="url(#evilGlow)"/>
+  <circle cx="163" cy="165" r="1" fill="#4ade80" opacity="0.5"/>
+  <!-- Purple sparkles -->
+  <g filter="url(#purpleGlow)" opacity="0.9">
+    <line x1="25" y1="175" x2="25" y2="183" stroke="#c084fc" stroke-width="1.5"/>
+    <line x1="21" y1="179" x2="29" y2="179" stroke="#c084fc" stroke-width="1.5"/>
+    <line x1="22" y1="176" x2="28" y2="182" stroke="#c084fc" stroke-width="1"/>
+    <line x1="28" y1="176" x2="22" y2="182" stroke="#c084fc" stroke-width="1"/>
+  </g>
+  <g filter="url(#purpleGlow)" opacity="0.8">
+    <line x1="175" y1="175" x2="175" y2="181" stroke="#4ade80" stroke-width="1.5"/>
+    <line x1="172" y1="178" x2="178" y2="178" stroke="#4ade80" stroke-width="1.5"/>
+  </g>
+
+  <!-- Feet (bare like ref) -->
+  <ellipse cx="84" cy="270" rx="8" ry="4" fill="#c8a870"/>
+  <ellipse cx="116" cy="270" rx="8" ry="4" fill="#c8a870"/>
+  <!-- Toe claws -->
+  <path d="M78,268 C75,265 74,263 76,262" stroke="#c8a870" stroke-width="3" stroke-linecap="round"/>
+  <path d="M112,268 C109,265 108,263 110,262" stroke="#c8a870" stroke-width="3" stroke-linecap="round"/>
+
+  <title>HarmPixie - Mischievous Spooky Halloween Pixie</title>
+</svg>
